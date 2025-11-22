@@ -1,0 +1,13 @@
+age,city,country,department,email,job_title,name,phone,salary
+28,Москва,Russia,,,,Анна,,
+35,СПб,Russia,,,,Иван,,
+40,Kazan,Russia,,,,Elena,,
+32,,Russia,,john@mail.ru,,,,85000
+29,,Russia,,sveta@gmail.com,,,,72000
+45,,Kazakhstan,,boss@almaty.kz,,,,120000
+,,Russia,IT,,,Олег,+79161234567,
+,,USA,Sales,,,John,+14150001111,
+,,Russia,HR,,,Лена,+79219876543,
+31,Екатеринбург,Russia,,,Developer,Михаил,,
+27,Новосибирск,Russia,,,Designer,Дарья,,
+38,Almaty,Kazakhstan,,,Managers,Bob,,

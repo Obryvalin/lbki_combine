@@ -27,4 +27,9 @@
 
 ### Запуск без установки
 ```bash
-python lbki_combine.py
+python lbki_combine.py --gui
+```
+### Пример CLI
+```bash
+python lbki_combine.py users_*.csv -o all_union.csv --mode union
+```
